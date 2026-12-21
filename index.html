@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07152b">
+  <title>Professional Repair Center</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Professional Repair Center home">
+      <span class="brand-mark">⚙️</span><span><b>Professional</b><strong>Repair Center</strong></span>
+    </a>
+    <nav class="topnav">
+      <button class="nav-pill active" data-view="home">⌂ <span>Home</span></button>
+      <button class="nav-pill" data-view="categories">▦ <span>All Categories</span>⌄</button>
+      <button class="nav-pill" data-view="about">ⓘ <span>About</span></button>
+      <button class="nav-pill" data-view="contact">✉ <span>Contact</span></button>
+    </nav>
+    <button id="themeToggle" class="icon-button" title="Toggle theme">☼</button>
+    <button class="account-button" id="accountButton">♙ <span>My Account</span>⌄</button>
+  </header>
+
+  <div class="app-shell">
+    <aside class="sidebar">
+      <button class="side-link selected" data-view="home">⌂ <span>Home</span></button>
+      <button class="side-link" data-view="categories">▦ <span>All Categories</span></button>
+      <button class="side-link" data-view="favorites">♡ <span>Favorites</span></button>
+      <button class="side-link" data-view="recent">◷ <span>Recent</span></button>
+      <button class="side-link" data-view="settings">⚙ <span>Settings</span></button>
+      <button class="side-link" data-view="help">? <span>Help</span></button>
+      <div class="sidebar-promo">
+        <div class="shield">✓</div>
+        <b>Expert Service<br>You Can Trust</b>
+        <small>Repair · Maintain · Save</small>
+        <div class="tech-art">🔧<br><span>TECHNICIAN</span></div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <section id="homeView" class="view">
+        <div class="hero">
+          <div class="hero-copy">
+            <h1>Professional<br><em>Repair Center</em></h1>
+            <p>Fix It · Use It Longer · Save Money</p>
+          </div>
+          <div class="hero-emoji" aria-hidden="true">🧺 🧊 ❄️ 📺 🏍️ 💻 📱</div>
+        </div>
+        <form id="searchForm" class="search-row">
+          <label class="search-box">⌕ <input id="searchInput" type="search" placeholder="Search for an appliance or device..."></label>
+          <button class="primary-button" type="submit">⌕ Search</button>
+        </form>
+        <div id="categoryGrid" class="category-grid"></div>
+      </section>
+
+      <section id="detailView" class="view hidden">
+        <div class="detail-heading">
+          <button id="backButton" class="secondary-button">← Back to categories</button>
+          <div><p class="eyebrow">APPLIANCE FOLDER</p><h1 id="detailTitle">Appliance</h1></div>
+          <button id="favoriteButton" class="secondary-button">♡ Add to Favorites</button>
+        </div>
+        <div class="topics-toolbar">
+          <div><strong id="topicCount">0 topics</strong><p class="muted">Each topic is independent and has its own title, photos, and description.</p></div>
+          <button id="addTopicButton" class="primary-button" type="button">＋ Add Topic</button>
+        </div>
+        <form id="topicForm" class="topic-form hidden">
+          <h2 id="topicFormHeading">Add New Topic</h2>
+          <label for="topicTitleInput">Title</label>
+          <input id="topicTitleInput" type="text" placeholder="Example: Power supply diagnosis" required>
+          <label for="topicDescriptionInput">Description / Repair Notes</label>
+          <textarea id="topicDescriptionInput" placeholder="Write detailed symptoms, diagnosis, steps, parts used, and other notes..."></textarea>
+          <label for="topicPhotoInput">Photos (you can select multiple)</label>
+          <input id="topicPhotoInput" type="file" accept="image/*" multiple>
+          <div class="topic-form-actions">
+            <button id="saveTopicButton" class="primary-button" type="submit">Save Topic</button>
+            <button id="cancelTopicButton" class="secondary-button" type="button">Cancel</button>
+          </div>
+          <p class="muted">No app-set photo count, file-size, or description word limit. Actual storage depends on available browser/device space.</p>
+        </form>
+        <div id="topicsList" class="topics-list"></div>
+      </section>
+
+      <section id="simpleView" class="view hidden">
+        <button id="simpleBack" class="secondary-button">← Home</button>
+        <h1 id="simpleTitle">About</h1>
+        <p id="simpleText" class="simple-text"></p>
+      </section>
+    </main>
+  </div>
+
+  <footer class="footer-bar">
+    <div>🛠 <span>Professional<br>Technician</span></div><i></i>
+    <div>🛡 <span>Quality Service</span></div><i></i>
+    <div>⚡ <span>Fast & Reliable</span></div><i></i>
+    <div>🤝 <span>Affordable Price</span></div>
+    <strong>Your Trusted Repair Partner</strong>
+  </footer>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
